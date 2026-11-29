@@ -146,11 +146,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792800029,
-        "narHash": "sha256-wGXGEK513XVIQ1gRqYwqntAYDlH+VF7psaq0yBepHTA=",
+        "lastModified": 1794962247,
+        "narHash": "sha256-V5SBPMFRt0nAlWvSpeBRxZ8AEx1XybDhvMxTZU8CKtA=",
         "owner": "anteriorai",
         "repo": "package-lock2nix",
-        "rev": "62d43010cfbf23cf56c348a80761892c82145be5",
+        "rev": "5d4ab60955899ef42b74a1bc389823e2bba860d6",
         "type": "github"
       },
       "original": {
